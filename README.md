@@ -1,25 +1,39 @@
 # Hi, I'm Gonçalo Moreira 👋
 
-I'm an **Electrical & Computer Engineer** interested in building intelligent systems that combine **software, embedded computing, AI, automation, and robotics**.
+I'm an **Electronics & Computer Engineer** who enjoys understanding how things work, solving complex problems and building things from scratch.
 
-Currently working as a **Quant Engineer** with Python and C++, while exploring projects in **autonomous systems, drones, edge AI, and intelligent software**.
+I'm particularly interested in the **software engineering, embedded systems and artificial intelligence**, from designing processors to developing intelligent software.
 
-### 🔧 What I work with
+Also like a lot Drones and things related to that part, so I might develop something related to that (still figuring it out).
+
+### 🛠️ What I work with
 
 - **Software:** Python · C · C++ · Bash
-- **Systems:** Linux · Embedded Linux · ARM · STM32 · FPGA
-- **AI & Data:** Machine Learning · scikit-learn · pandas · NumPy
-- **Embedded:** Buildroot · Bao Hypervisor · PMU · Multicore Systems
-- **Tools:** Git · Docker · GCC/G++ · GDB
+- **AI & Data:** scikit-learn · PyTorch · TensorFlow · pandas · NumPy
+- **Systems:** Linux · ARM · Yocto · Buildroot · Bao Hypervisor
+- **Hardware:** FPGA · Verilog · Computer Architecture
+- **Tools:** Git · Docker · Jenkins · GDB · CMake
+
+### 💻 Some things I've built
+
+| Project | What it's about |
+|---|---|
+| **ExtractAI** | Intelligent feature extraction and selection |
+| **ML-perf_prediction** | Machine learning for multicore performance prediction |
+| **Bao PMU Profiler** | Hardware performance monitoring within a hypervisor |
+| **VeSPA & RocketC** | FPGA processor, compiler and assembler |
+| **CMS** | Embedded Linux-based assistive monitoring system |
+| **KUKA Robotics** | Robotic manipulation, motion control and computer vision |
 
 ### 🔬 Research
 
-My MSc research at the **University of Minho** focuses on using **machine learning and hardware performance monitoring to characterize and predict the behaviour of mixed-criticality multicore systems**.
+My MSc research at the **University of Minho** explores how machine learning and hardware performance counters can help us understand and predict interference in multicore systems. It gave an in depth analysis on how CPUs and overall performance is degraded at the architectural level. 
 
-### 🚀 Interests
+### 🚀 What interests me
 
-`Embedded Systems` · `AI/ML` · `Robotics` · `Drones` · `Autonomous Systems` · `Edge AI` · `Software Architecture` · `Quantitative Engineering`
+Software Architecture · AI/ML · Embedded Systems · Robotics · Autonomous Systems · Aerospace · Quantitative Development
 
-### 🌐 Connect
+I'm always curious about new technologies and particularly enjoy projects that challenge me to learn something outside my comfort zone.
+Also like to watch Series and Movies and love outdoors especially the mountains.
 
-[LinkedIn](https://www.linkedin.com/in/gon%C3%A7alo-moreira-702164268/)
+Currently building personal projects and exploring new opportunities.
