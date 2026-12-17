@@ -21,7 +21,7 @@ Also like a lot Drones and things related to that part, so I might develop somet
 | **ExtractAI** | Intelligent feature extraction and selection |
 | **ML-perf_prediction** | Machine learning for multicore performance prediction |
 | **Bao PMU Profiler** | Hardware performance monitoring within a hypervisor |
-| **VeSPA & RocketC** | FPGA processor, compiler and assembler |
+| **VeSPA & RocketC** | FPGA processor, compiler and assembler (Team Project)|
 | **CMS** | Embedded Linux-based assistive monitoring system |
 | **KUKA Robotics** | Robotic manipulation, motion control and computer vision |
 
